@@ -1,0 +1,18 @@
+.contenido{background:;width:900px; height:1200px;margin:auto}
+.Emprendimiento{background:;width:900px; height:250px}
+.origen{background:;width:900px; height:200px;float:left}
+.creacion{background:;width:900px; height:250px;float:left}
+.imagen1{background:;width:450px; height:300px;float:left}
+.imagen2{background:;width:450px; height:300px;float:left}
+.tecnica{background:;width:900px; height:200px;float:left}
+
+h1{
+color: black;
+font-size:25px;
+font-family:"brush scrip MT", cursive;
+}
+p{
+font-family: "LUCIDA HADWRITING", CURSIVE;
+font-size: 15px;
+color: blue;
+}
